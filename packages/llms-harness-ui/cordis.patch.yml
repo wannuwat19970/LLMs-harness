@@ -1,0 +1,54 @@
+# LLMs harness UI & local-only cleanup bundle patch.
+# Disables cloud/DeepSeek account, official whale branding, feedback, cloud search,
+# office/pwsh bloat, and background LLM title generation, then mounts llms-harness-ui.
+
+- id: deepseek-account
+  disabled: true
+- id: llm-deepseek-account
+  disabled: true
+- id: llm-deepseek
+  disabled: true
+- id: ui-settings-account
+  disabled: true
+- id: ui-account-notifications
+  disabled: true
+- id: ui-brand-official
+  disabled: true
+- id: ui-message-feedback
+  disabled: true
+- id: message-feedback
+  disabled: true
+- id: command-feedback
+  disabled: true
+- id: session-log-deepseek
+  disabled: true
+- id: ui-settings-session-log
+  disabled: true
+- id: ui-settings-web-search
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+- id: web-deepseek-api
+  disabled: true
+- id: office-kit
+  disabled: true
+- id: skill-office
+  disabled: true
+- id: pwsh-sandbox
+  disabled: true
+- id: tool-pwsh
+  disabled: true
+- id: session-title-llm
+  disabled: true
+- id: preset-cordis
+  disabled: true
+- id: session-telemetry-otel
+  disabled: true
+- id: desktop-product-telemetry
+  disabled: true
+- id: product-analytics
+  disabled: true
+
+- insert:
+    - id: llms-harness-ui
+      name: llms-harness-ui
